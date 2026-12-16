@@ -1,0 +1,29 @@
+{
+    "algorithms_mjs": {
+        "rng": 15,
+        "Heap": 28,
+        "Trie": 87,
+        "graph": 145,
+        "matrix": 166,
+        "bfs": 186,
+        "dfs": 210,
+        "reconstructPath": 230,
+        "dijkstra": 248,
+        "lasVegas": 288,
+        "backtracking": 317,
+        "monteCarlo": 348,
+        "weighted": 375,
+        "transition": 392,
+        "euler": 409,
+        "ecosystem": 420
+    },
+    "app_mjs": {
+        "question": 76,
+        "start": 132,
+        "answer": 166,
+        "tick": 187,
+        "maze": 327,
+        "eco": 385,
+        "lab": 411
+    }
+}

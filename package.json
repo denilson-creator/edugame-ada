@@ -1,0 +1,16 @@
+{
+    "name": "edugame",
+    "version": "2.0.0",
+    "private": true,
+    "type": "module",
+    "description": "Plataforma web educativa para inicial y primaria; proyecto académico de ADA.",
+    "scripts": {
+        "start": "node server.mjs",
+        "dev": "node server.mjs",
+        "test": "node --test tests/*.test.mjs",
+        "bench": "node benchmark.mjs"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
